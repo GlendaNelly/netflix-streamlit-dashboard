@@ -1,0 +1,6 @@
+.streamlit/secrets.toml
+NtF-firKey.json
+.venv/
+__pycache__/
+~$*.docx
+*.tmp
